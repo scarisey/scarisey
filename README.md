@@ -4,6 +4,7 @@
 # ⭐ Must See Repositories:
 | Repository | Description | Tech Stack |
 | :--- | :--- | :--- |
+|<a href="https://github.com/scarisey/harness-jail" target="_blank">**harness-jail**</a>| Put your harness in jail. For any nix system. | ![Nix](https://img.shields.io/badge/-Nix-blue?style=flat-square) |
 |<a href="https://github.com/scarisey/pullix" target="_blank">**pullix**</a>| Pull based deployment of NixOs Flakes.  | ![Rust](https://img.shields.io/badge/-Rust-orange?style=flat-square)|
 | <a href="https://github.com/scarisey/nixos-dotfiles" target="_blank">**nixos-dotfiles**</a> | Managing my computers with Nix and dotfiles. | ![Nix](https://img.shields.io/badge/-Nix-blue?style=flat-square) |
 | <a href="https://github.com/scarisey/homelab-nix" target="_blank">**homelab-nix**</a> | Strongly opiniated NixOS module to manage my homelab.  | ![Nix](https://img.shields.io/badge/-Nix-blue?style=flat-square) |
